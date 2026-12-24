@@ -21,14 +21,14 @@
 
     Requirements:
         - ActiveDirectory PowerShell Module
-        - Access to fsdc4.fs.uml.edu
+        - Access to Domain
 #>
 
 
 Import-Module ActiveDirectory
 
 # Configuration
-$DomainController = 'fsdc4.fs.uml.edu'
+$DomainController = '#dc01.yourdomain.local#'
 
 # Prompt for manager
 $ManagerInput = Read-Host "Enter Manager Email Address or SAM Account Name"
