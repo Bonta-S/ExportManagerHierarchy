@@ -1,0 +1,20 @@
+# Handle line endings consistently across platforms
+* text=auto
+
+# Windows PowerShell scripts must keep CRLF line endings
+# (some Windows tooling mis-parses LF-only .ps1 files)
+*.ps1  text working-tree-attr eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+
+# Documentation and markup
+*.md   text eol=lf
+LICENSE text eol=lf
+
+# Data files
+*.csv  text
+
+# Never normalize binary files
+*.png  binary
+*.jpg  binary
+*.gif  binary
