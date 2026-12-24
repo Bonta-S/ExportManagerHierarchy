@@ -1,0 +1,26 @@
+#
+# .gitignore — ExportManagerHierarchy
+#
+
+# Script output: timestamped hierarchy exports written to the script folder
+ManagerHierarchy_*.csv
+*.csv
+
+# PowerShell runtime artifacts
+*.tmp
+*.log
+Session*/
+
+# Local editor/workspace settings
+.vs/
+*.user
+*.suo
+
+# Packaged copies
+*.zip
+publish/
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
